@@ -2,5 +2,7 @@
 # info: use cmake, opencv, edge detection
 .vscode
 .gitattributes
-build
+# all of builds and link executables
+build*
 output 
+canny_build*
