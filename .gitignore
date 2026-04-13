@@ -1,0 +1,6 @@
+# file: .gitignore
+# info: use cmake, opencv, edge detection
+.vscode
+.gitattributes
+build
+output 
