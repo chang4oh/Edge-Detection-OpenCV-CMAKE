@@ -29,7 +29,7 @@ static void CannyThreshold(int, void*)
  
 int main( int argc, char** argv )
 {
-  CommandLineParser parser( argc, argv, "{@input | ../default.jpg | input image}" );
+  CommandLineParser parser( argc, argv, "{@input | ../input-ghastly5.png | input image}" );
   src = imread( samples::findFile( parser.get<String>( "@input" ) ), IMREAD_COLOR ); // Load an image
  
   if( src.empty() )

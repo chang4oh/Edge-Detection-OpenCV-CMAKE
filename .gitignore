@@ -4,5 +4,10 @@
 .gitattributes
 # all of builds and link executables
 build*
-output 
-canny_build*
+output*
+input*
+pikachu* 
+/canny_build
+/custom_corner
+/harris_corner_build
+/shi_tomasi_corner_build

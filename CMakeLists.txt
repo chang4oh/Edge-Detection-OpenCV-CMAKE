@@ -10,6 +10,10 @@ find_package(OpenCV REQUIRED)
 # Equivalent to g++ main.cpp -o output
 # add_executable(output main.cpp)
 add_executable(output canny.cpp)
+# add_executable(output harris_corner.cpp)
+# add_executable(output shi_tomasi_corner.cpp)
+# add_executable(output custom_corner.cpp)
+
 
 # Link OpenCV libraries
 target_link_libraries(output ${OpenCV_LIBS})
